@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="theme-color" content="#07172f">
+  <meta name="description" content="Bullet Baller - a basketball arcade shooting game.">
+  <title>Bullet Baller</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-ball">🏀</span><div><strong>BULLET BALLER</strong><small>ARCADE SHOOTING</small></div></div>
+      <button id="installBtn" class="install" hidden>＋ Install</button>
+    </header>
+
+    <section class="scoreboard" aria-label="Game statistics">
+      <div class="stat"><small>SCORE</small><strong id="score">0</strong></div>
+      <div class="stat"><small>BEST</small><strong id="best">0</strong></div>
+      <div class="stat"><small>MADE</small><strong id="made">0</strong></div>
+      <div class="stat"><small>SHOTS</small><strong id="shots">0</strong></div>
+    </section>
+
+    <section class="game-shell">
+      <canvas id="game" aria-label="Basketball shooting game"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="overlay-card">
+          <div class="overlay-icon">🏀</div>
+          <h1 id="overlayTitle">BULLET BALLER</h1>
+          <p id="overlayText">Drag the ball backward, then release to shoot. Score as many baskets as you can!</p>
+          <button id="playBtn" class="primary">PLAY NOW <span>→</span></button>
+        </div>
+      </div>
+      <div id="toast" class="toast" role="status"></div>
+    </section>
+
+    <nav class="controls">
+      <button id="pauseBtn" disabled>Ⅱ Pause</button>
+      <button id="newBtn">↻ New Game</button>
+      <button id="highBtn">★ Best Score</button>
+    </nav>
+    <p class="help">HOW TO PLAY: Touch or click the ball, drag backward, and release to shoot.</p>
+    <footer>Bullet Baller · Offline-ready arcade game</footer>
+  </main>
+  <script src="./app.js" defer></script>
+</body>
+</html>

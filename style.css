@@ -1,0 +1,27 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;font-family:Arial,Helvetica,sans-serif;background:#050d1b;color:#fff}
+html,body{margin:0;min-height:100%;background:radial-gradient(ellipse at 50% 0%,#12365a 0,#07172f 45%,#050d1b 100%);overscroll-behavior:none}
+body{min-height:100svh;padding:env(safe-area-inset-top) 12px env(safe-area-inset-bottom)}
+.app{width:min(100%,1000px);margin:0 auto;padding:12px 0 18px}
+.topbar{display:flex;align-items:center;justify-content:space-between;margin:0 auto 12px;max-width:900px}
+.brand{display:flex;align-items:center;gap:10px;letter-spacing:1.5px}.brand-ball{font-size:32px}.brand strong{display:block;font-size:17px}.brand small{display:block;color:#7edcff;font-size:9px;letter-spacing:3px;margin-top:3px}
+button{font:700 13px Arial,sans-serif;color:#fff;border:1px solid #356182;background:#102b48;border-radius:10px;padding:11px 15px;cursor:pointer;touch-action:manipulation}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:active{transform:scale(.98)}
+.install,.primary{background:linear-gradient(135deg,#ff9c35,#ed5426);border:0;box-shadow:0 5px 20px #f26b2d55}
+.scoreboard{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:900px;margin:0 auto 10px}
+.stat{background:#0b2038;border:1px solid #1b496b;border-radius:10px;text-align:center;padding:8px 4px;box-shadow:inset 0 0 18px #0c4a7222}
+.stat small{display:block;color:#83c8e8;font-size:9px;letter-spacing:1.5px}.stat strong{display:block;font-size:22px;margin-top:3px;font-variant-numeric:tabular-nums}
+.game-shell{position:relative;width:100%;max-width:900px;margin:auto;aspect-ratio:8/5;min-height:280px;max-height:68svh;border:2px solid #267ba0;border-radius:15px;overflow:hidden;background:#07172f;box-shadow:0 0 28px #0b9ed044;touch-action:none}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+.overlay{position:absolute;inset:0;display:grid;place-items:center;background:#020a16a8;padding:15px;transition:opacity .2s}
+.overlay.hidden{opacity:0;pointer-events:none}
+.overlay-card{width:min(92%,390px);text-align:center;padding:22px 20px;border:1px solid #3b82a6;border-radius:18px;background:linear-gradient(145deg,#102d4bfa,#07172ff5);box-shadow:0 12px 40px #0008}
+.overlay-icon{font-size:38px}.overlay h1{font-size:clamp(20px,4vw,30px);letter-spacing:2px;margin:8px 0;color:#ffad55}.overlay p{font-size:13px;line-height:1.5;color:#d2e6f2;margin:0 auto 18px;max-width:310px}
+.primary{min-width:170px;padding:13px 20px}.primary span{margin-left:10px}
+.controls{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:12px auto 8px}
+.help{text-align:center;color:#b7d4e5;font-size:11px;line-height:1.5;margin:8px auto;max-width:600px}
+footer{text-align:center;color:#64839a;font-size:10px;margin-top:14px}
+.toast{position:absolute;left:50%;top:12px;transform:translate(-50%,-15px);opacity:0;pointer-events:none;background:#ff8b32;color:#1d1208;font-weight:900;padding:10px 16px;border-radius:30px;white-space:nowrap;transition:.2s;z-index:3}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:520px){.app{padding-top:7px}.brand strong{font-size:14px}.brand-ball{font-size:27px}.stat{padding:7px 2px}.stat strong{font-size:19px}.game-shell{min-height:270px;max-height:62svh;border-radius:10px}.controls button{flex:1;padding:10px 6px;font-size:11px}.overlay-card{padding:16px 12px}.overlay p{font-size:12px}}
